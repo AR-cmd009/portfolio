@@ -1,0 +1,21 @@
+{
+  "settings": {
+    "color": "#9fdcff",
+    "glow": 0.8,
+    "glowSize": 1,
+    "nodeSize": 3,
+    "links": 3,
+    "rings": 3,
+    "beads": 800,
+    "beadSpeed": 2.1,
+    "comets": true,
+    "spin": 0,
+    "pulse": true,
+    "stars": true,
+    "clouds": true,
+    "labels": true,
+    "quality": "fast",
+    "saveGpu": true,
+    "motion": "auto"
+  }
+}

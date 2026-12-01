@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "d43f3bac94f410e4",
+    "type": "split",
+    "children": [
+      {
+        "id": "db16c3cd74f3cb3a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "69c713edccecccdc",
+            "type": "leaf",
+            "state": {
+              "type": "nebula",
+              "state": {},
+              "icon": "orbit",
+              "title": "Nebula"
+            }
+          },
+          {
+            "id": "c5b715b87963e68c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2122fa034bf2eeed",
+    "type": "split",
+    "children": [
+      {
+        "id": "4ee23656d9a87152",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea0e00ea4c970280",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4bafc2b98d02e7ff",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0224ed7ece0cb500",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "30170cfacae7c34d",
+    "type": "split",
+    "children": [
+      {
+        "id": "134907cd51c98b1c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8da56553dd5d39c6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "77a71497cf2911bb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8e6e0d30549f5969",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "853909889dd30faf",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "38dc3fc4b66b52ce",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian42-brat:BRAT": false,
+      "nebula:Nebula": false,
+      "copilot:Open Copilot Chat": false
+    }
+  },
+  "active": "c5b715b87963e68c",
+  "lastOpenFiles": [
+    "dist/sitemap-0.xml",
+    "dist/index.html",
+    "dist/sitemap-index.xml",
+    "dist/rss.xml",
+    "dist/projects/design-system/index.html",
+    "dist/projects/task-management-app/index.html",
+    "dist/projects/ecommerce-platform/index.html",
+    "dist/projects/analytics-dashboard/index.html",
+    "dist/projects/task-management-app",
+    "dist/projects/design-system",
+    "dist/projects/ecommerce-platform",
+    "dist/favicon.svg",
+    "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/tslib/SECURITY.md",
+    "node_modules/@tailwindcss/oxide-wasm32-wasi/README.md",
+    "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/tslib/README.md",
+    "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@tybys/wasm-util/README.md",
+    "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/wasi-threads/README.md",
+    "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/runtime/README.md",
+    "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/core/README.md",
+    "copilot/skills/obsidian-markdown/SKILL.md",
+    "node_modules/caniuse-lite/README.md",
+    "node_modules/update-browserslist-db/README.md",
+    "node_modules/node-releases/README.md",
+    "node_modules/escalade/readme.md",
+    "node_modules/sucrase/node_modules/commander/CHANGELOG.md",
+    "node_modules/fast-glob/node_modules/glob-parent/CHANGELOG.md",
+    "node_modules/lilconfig/readme.md",
+    "node_modules/tailwindcss/node_modules/readdirp/README.md",
+    "node_modules/dlv/README.md",
+    "node_modules/didyoumean/README.md",
+    "node_modules/tailwindcss/node_modules/chokidar/node_modules/glob-parent/CHANGELOG.md",
+    "node_modules/merge2/README.md",
+    "node_modules/tailwindcss/lib/postcss-plugins/nesting/README.md",
+    "node_modules/tailwindcss/lib/value-parser/README.md",
+    "node_modules/@jridgewell/remapping/README.md",
+    "node_modules/postcss-load-config/README.md",
+    "node_modules/is-glob/README.md"
+  ]
+}

@@ -1,0 +1,112 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  canonicalURL?: string;
+  ogImage?: string;
+  noIndex?: boolean;
+}
+
+const {
+  title,
+  description = "I create websites — fast, accessible, and beautifully crafted. Full-stack developer specializing in modern web technologies.",
+  canonicalURL,
+  ogImage = "/og-default.jpg",
+  noIndex = false,
+} = Astro.props;
+
+const siteTitle = "Portfolio";
+const fullTitle = `${title} | ${siteTitle}`;
+const siteURL = new URL(Astro.url).origin;
+const canonical = canonicalURL ? new URL(canonicalURL, siteURL).href : Astro.url.href;
+const ogImageURL = new URL(ogImage, siteURL).href;
+---
+
+<!doctype html>
+<html lang="en" class="preserve-3d">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noIndex && <meta name="robots" content="noindex, nofollow" />}
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImageURL} />
+    <meta property="og:site_name" content={siteTitle} />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={canonical} />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageURL} />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist+Variable:wght@300..700&family=Geist+Mono+Variable:wght@300..700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Variable:wght@300..700&family=Geist+Mono+Variable:wght@300..700&display=swap" media="print" onload="this.media='all'" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- RSS -->
+    <link rel="alternate" type="application/rss+xml" title="Blog RSS" href="/rss.xml" />
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Web Developer",
+      "url": siteURL,
+      "sameAs": [
+        "https://github.com",
+        "https://twitter.com",
+        "https://linkedin.com"
+      ],
+      "knowsAbout": ["Web Development", "React", "TypeScript", "Astro", "Node.js", "CSS", "Accessibility"]
+    })} />
+  </head>
+  <body class="animate-fade-in">
+    <slot />
+    <script is:inline>
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.focus({ preventScroll: true });
+          }
+        });
+      });
+
+      // Intersection Observer for scroll animations
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animate-fade-in', 'animate-slide-up');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+    </script>
+  </body>
+</html>

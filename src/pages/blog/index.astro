@@ -1,0 +1,110 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import { getBlogPosts, formatDate, generateExcerpt } from "../../lib/obsidian";
+
+const posts = await getBlogPosts();
+const featuredPosts = posts.filter(p => p.frontmatter.featured);
+const regularPosts = posts.filter(p => !p.frontmatter.featured);
+---
+
+<MainLayout title="Blog" description="Thoughts on web development, accessibility, performance, and building better software." currentPath="/blog">
+  <section class="section-sm" aria-labelledby="blog-heading">
+    <div class="container">
+      <header class="max-w-3xl" data-animate>
+        <h1 id="blog-heading" class="heading-1 mb-4">Blog</h1>
+        <p class="text-body-lg text-muted">
+          Writing about web development, accessibility, performance, and the craft of building software.
+          All posts authored in <a href="https://obsidian.md" class="link" target="_blank" rel="noopener noreferrer">Obsidian</a> and published automatically.
+        </p>
+      </header>
+    </div>
+  </section>
+
+  {featuredPosts.length > 0 && (
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <h2 id="featured-heading" class="heading-2 mb-8" data-animate>Featured</h2>
+        <div class="grid grid-2">
+          {featuredPosts.map((post, i) => (
+            <article class="card card-interactive group" data-animate style={`animation-delay: ${i * 0.1}s`}>
+              <div class="aspect-video bg-gradient-to-br from-accent-dim to-cool-dim mb-4 rounded-lg flex-center relative overflow-hidden">
+                <svg class="w-12 h-12 text-accent/50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+              </div>
+              <div class="flex-gap-2 flex-wrap mb-3">
+                <span class="tag tag-accent text-xs">Featured</span>
+                {post.frontmatter.tags?.slice(0, 3).map(tag => (
+                  <span class="tag text-xs" key={tag}>{tag}</span>
+                ))}
+              </div>
+              <h3 class="heading-4 mb-2 group-hover:text-accent transition-colors">{post.frontmatter.title}</h3>
+              <p class="text-body text-muted mb-4 line-clamp-3">
+                {post.frontmatter.description || generateExcerpt(post.content)}
+              </p>
+              <div class="flex-gap-4 text-sm text-subtle mb-4">
+                <time datetime={post.frontmatter.date}>{formatDate(post.frontmatter.date)}</time>
+                <span>{post.readingTime} min read</span>
+              </div>
+              <a href={post.url} class="link text-sm font-medium inline-flex flex-gap-2">
+                Read Article
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="section" aria-labelledby="posts-heading">
+    <div class="container">
+      <h2 id="posts-heading" class="heading-2 mb-8" data-animate>All Posts</h2>
+      <div class="grid grid-3">
+        {regularPosts.map((post, i) => (
+          <article class="card card-interactive group" data-animate style={`animation-delay: ${i * 0.08}s`}>
+            <div class="aspect-video bg-bg-elevated rounded-lg mb-4 relative overflow-hidden group-hover:bg-accent-dim/50 transition-colors">
+              <svg class="absolute inset-0 w-full h-full flex-center text-border/50 group-hover:text-accent/50 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </div>
+            <div class="flex-gap-2 flex-wrap mb-3">
+              {post.frontmatter.tags?.slice(0, 4).map(tag => (
+                <span class="tag text-xs" key={tag}>{tag}</span>
+              ))}
+            </div>
+            <h3 class="heading-4 mb-2 group-hover:text-accent transition-colors">{post.frontmatter.title}</h3>
+            <p class="text-body text-muted mb-4 line-clamp-2">
+              {post.frontmatter.description || generateExcerpt(post.content)}
+            </p>
+            <div class="flex-gap-4 text-sm text-subtle mb-4">
+              <time datetime={post.frontmatter.date}>{formatDate(post.frontmatter.date)}</time>
+              <span>{post.readingTime} min read</span>
+            </div>
+            <a href={post.url} class="link text-sm font-medium inline-flex flex-gap-2">
+              Read Article
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </article>
+        ))}
+      </div>
+
+      {regularPosts.length === 0 && (
+        <div class="card text-center py-12" data-animate>
+          <svg class="w-16 h-16 mx-auto text-border mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+          </svg>
+          <h3 class="heading-4 mb-2">No posts yet</h3>
+          <p class="text-muted">Add Markdown files to your Obsidian vault's Blog folder to see them here.</p>
+        </div>
+      )}
+    </div>
+  </section>
+</MainLayout>
