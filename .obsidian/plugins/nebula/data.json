@@ -9,13 +9,13 @@
     "beads": 800,
     "beadSpeed": 2.1,
     "comets": true,
-    "spin": 0,
+    "spin": 1,
     "pulse": true,
     "stars": true,
     "clouds": true,
     "labels": true,
     "quality": "fast",
     "saveGpu": true,
-    "motion": "auto"
+    "motion": "on"
   }
 }
