@@ -83,19 +83,19 @@ const skills = [
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12" />
               </svg>
-              <span>50+ projects delivered</span>
+              <span>Passionate about clean code</span>
             </div>
             <div class="flex-gap-2 items-center">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent" aria-hidden="true">
                 <path d="M12 20h9" /><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
               </svg>
-              <span>100% client satisfaction</span>
+              <span>Focused on learning</span>
             </div>
             <div class="flex-gap-2 items-center">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent" aria-hidden="true">
                 <circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" />
               </svg>
-              <span>On-time delivery</span>
+              <span>Open to opportunities</span>
             </div>
           </div>
         </div>
@@ -145,19 +145,13 @@ const skills = [
                   <div class="ml-4">✓ /index.html</div>
                   <div class="ml-4">✓ /about/index.html</div>
                   <div class="ml-4">✓ /projects/index.html</div>
-                  <div class="ml-4">✓ /projects/ecommerce-platform/index.html</div>
-                  <div class="ml-4">✓ /projects/task-management-app/index.html</div>
-                  <div class="ml-4">✓ /projects/design-system/index.html</div>
-                  <div class="ml-4">✓ /projects/analytics-dashboard/index.html</div>
                   <div class="ml-4">✓ /blog/index.html</div>
-                  <div class="ml-4">✓ /blog/building-this-portfolio/index.html</div>
-                  <div class="ml-4">✓ /blog/accessibility-first-development/index.html</div>
                   <div class="ml-4">✓ /contact/index.html</div>
                   <div class="ml-4">✓ /rss.xml</div>
                   <div class="ml-4">✓ /sitemap-index.xml</div>
                 </div>
 
-                <div class="text-accent mt-2">✓ 11 pages built in 3.27s</div>
+                <div class="text-accent mt-2">✓ 7 pages built in 2.1s</div>
                 <div class="text-success mt-1">Build complete! Ready for deployment.</div>
 
                 <div class="flex-gap-2 text-muted mt-4">
@@ -236,36 +230,6 @@ const skills = [
     </div>
   </section>
 
-  <!-- Featured Projects -->
-  <section class="section" aria-labelledby="projects-heading">
-    <div class="container">
-      <header class="flex-between mb-12" data-animate>
-        <div>
-          <h2 id="projects-heading" class="heading-2 mb-2">Featured Projects</h2>
-          <p class="text-body text-muted">A selection of recent work</p>
-        </div>
-        <a href="/projects" class="btn btn-ghost">View All</a>
-      </header>
-      <div class="grid grid-3">
-        {featuredProjects.map((project, i) => (
-          <article class="card card-interactive" data-animate style={`animation-delay: ${i * 0.1}s`}>
-            <img src={project.image} alt={project.title} class="aspect-video w-full object-cover rounded-lg mb-4" />
-            <h3 class="heading-4 mb-2">{project.title}</h3>
-            <p class="text-body text-muted mb-4">{project.description}</p>
-            <div class="flex flex-wrap flex-gap-2 mb-4">
-              {project.tags.map(tag => <span class="tag">{tag}</span>)}
-            </div>
-            <a href={project.link} class="link text-sm font-medium inline-flex flex-gap-2">
-              View Project
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
-            </a>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
 
   <!-- Process Section -->
   <section class="section bg-bg-elevated/30" aria-labelledby="process-heading">

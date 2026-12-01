@@ -16,12 +16,6 @@ const footerLinks = {
     { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact" },
   ],
-  "Resources": [
-    { href: "/rss.xml", label: "RSS Feed" },
-    { href: "/sitemap.xml", label: "Sitemap" },
-    { href: "/privacy", label: "Privacy" },
-    { href: "/terms", label: "Terms" },
-  ],
 };
 
 const icons = {
@@ -62,19 +56,6 @@ const icons = {
         <h3 class="heading-4 mb-4">Quick Links</h3>
         <ul class="flex flex-col flex-gap-2">
           {footerLinks["Quick Links"].map(link => (
-            <li>
-              <a href={link.href} class="text-sm text-muted hover:text-fg transition-colors">
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
-
-      <nav aria-label="Resources">
-        <h3 class="heading-4 mb-4">Resources</h3>
-        <ul class="flex flex-col flex-gap-2">
-          {footerLinks["Resources"].map(link => (
             <li>
               <a href={link.href} class="text-sm text-muted hover:text-fg transition-colors">
                 {link.label}

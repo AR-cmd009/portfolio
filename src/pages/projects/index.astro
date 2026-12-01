@@ -25,158 +25,7 @@ function getProjectIcon(id: string) {
   return icons[id] || icons.ecommerce;
 }
 
-const projects = [
-  {
-    id: "ecommerce",
-    title: "E-Commerce Platform",
-    description: "Full-stack e-commerce solution with real-time inventory management, Stripe payments, customer accounts, and comprehensive admin dashboard.",
-    longDescription: "Built a complete e-commerce platform from the ground up, handling everything from product catalog management to order fulfillment. The system supports multiple vendors, variant products, dynamic pricing, and integrates with major shipping providers.",
-    tags: ["Next.js 14", "TypeScript", "PostgreSQL", "Prisma", "Tailwind CSS", "Stripe", "NextAuth.js"],
-    category: "Full-Stack",
-    status: "Live",
-    link: "https://example.com",
-    github: "https://github.com",
-    image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&q=80&w=800",
-    features: [
-      "Real-time inventory synchronization",
-      "Multi-vendor marketplace support",
-      "Stripe Connect for split payments",
-      "Admin dashboard with analytics",
-      "Email notifications (SendGrid)",
-      "Automated tax calculation",
-    ],
-    metrics: [
-      { label: "Page Load", value: "< 1.2s" },
-      { label: "Lighthouse", value: "98/100" },
-      { label: "Conversion", value: "+23%" },
-    ],
-  },
-  {
-    id: "taskmanager",
-    title: "Task Management App",
-    description: "Collaborative task manager with real-time updates, drag-and-drop Kanban boards, team workspaces, and advanced filtering.",
-    longDescription: "A productivity application inspired by Linear and Notion. Features real-time collaboration using WebSockets, optimistic UI updates, customizable workflows, and powerful search across all workspaces.",
-    tags: ["React 18", "Node.js", "Socket.io", "MongoDB", "Redis", "Tailwind CSS", "Zustand"],
-    category: "SaaS",
-    status: "Beta",
-    link: "https://example.com",
-    github: "https://github.com",
-    image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=800",
-    features: [
-      "Real-time collaborative editing",
-      "Drag-and-drop board management",
-      "Custom workflows & automations",
-      "Advanced search & filters",
-      "Dark/light theme system",
-      "Mobile-responsive design",
-    ],
-    metrics: [
-      { label: "WebSocket Latency", value: "< 50ms" },
-      { label: "Active Users", value: "2.4k+" },
-      { label: "Uptime", value: "99.9%" },
-    ],
-  },
-  {
-    id: "design-system",
-    title: "Design System",
-    description: "Accessible component library with Storybook documentation, design tokens, theming support, and multi-framework compatibility.",
-    longDescription: "A comprehensive design system built for scale. Includes 50+ components, design tokens for colors/spacing/typography, dark mode, RTL support, and packages for React, Vue, and vanilla HTML.",
-    tags: ["React", "TypeScript", "Storybook", "CSS Variables", "Vite", "Changesets", "Chromatic"],
-    category: "Library",
-    status: "v2.1.0",
-    link: "https://example.com",
-    github: "https://github.com",
-    image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=800",
-    features: [
-      "50+ accessible components",
-      "Design token system",
-      "Multi-framework support",
-      "Automated visual regression",
-      "Token Studio integration",
-      "Zero-runtime CSS-in-JS",
-    ],
-    metrics: [
-      { label: "Bundle Size", value: "12kb gzipped" },
-      { label: "Components", value: "50+" },
-      { label: "Weekly Downloads", value: "15k+" },
-    ],
-  },
-  {
-    id: "analytics-dashboard",
-    title: "Analytics Dashboard",
-    description: "Real-time analytics dashboard with customizable widgets, data visualization, export capabilities, and multi-tenant architecture.",
-    longDescription: "Enterprise-grade analytics platform for SaaS companies. Features real-time data streaming, custom report builder, scheduled exports, role-based access control, and white-label options.",
-    tags: ["Next.js", "TypeScript", "ClickHouse", "Tailwind", "Recharts", "tRPC", "NextAuth"],
-    category: "Dashboard",
-    status: "Live",
-    link: "https://example.com",
-    github: "https://github.com",
-    image: "/projects/analytics.jpg",
-    features: [
-      "Real-time data streaming",
-      "Custom report builder",
-      "Scheduled email reports",
-      "Role-based access control",
-      "White-label theming",
-      "API for custom integrations",
-    ],
-    metrics: [
-      { label: "Data Points/Day", value: "50M+" },
-      { label: "Query Latency", value: "< 200ms" },
-      { label: "Tenants", value: "200+" },
-    ],
-  },
-  {
-    id: "booking-system",
-    title: "Booking & Scheduling System",
-    description: "Appointment booking platform for service businesses with calendar sync, automated reminders, payment processing, and staff management.",
-    longDescription: "Complete scheduling solution for salons, clinics, and consultants. Handles complex availability rules, recurring appointments, waitlists, package deals, and integrates with Google Calendar, Outlook, and Stripe.",
-    tags: ["React Native", "Expo", "Node.js", "PostgreSQL", "Prisma", "Twilio", "Stripe"],
-    category: "Mobile + Web",
-    status: "Live",
-    link: "https://example.com",
-    github: "https://github.com",
-    image: "/projects/booking.jpg",
-    features: [
-      "Cross-platform (iOS, Android, Web)",
-      "Calendar synchronization",
-      "SMS/Email reminders",
-      "Staff & resource management",
-      "Package & membership billing",
-      "Offline-first mobile app",
-    ],
-    metrics: [
-      { label: "App Store Rating", value: "4.8★" },
-      { label: "Bookings/Month", value: "50k+" },
-      { label: "No-show Reduction", value: "67%" },
-    ],
-  },
-  {
-    id: "learning-platform",
-    title: "Learning Management System",
-    description: "Course platform with video streaming, progress tracking, assessments, certificates, and instructor tools.",
-    longDescription: "Modern LMS built for cohort-based courses. Features video hosting with adaptive streaming, interactive assignments, peer review, discussion forums, drip content scheduling, and detailed analytics for instructors.",
-    tags: ["Next.js", "TypeScript", "Mux", "PostgreSQL", "Prisma", "Tailwind", "tRPC"],
-    category: "EdTech",
-    status: "Development",
-    link: "https://example.com",
-    github: "https://github.com",
-    image: "/projects/lms.jpg",
-    features: [
-      "Adaptive video streaming (Mux)",
-      "Interactive assessments",
-      "Cohort & self-paced modes",
-      "Certificate generation",
-      "Instructor analytics dashboard",
-      "SCORM import/export",
-    ],
-    metrics: [
-      { label: "Video Delivery", value: "99.9% uptime" },
-      { label: "Completion Rate", value: "78%" },
-      { label: "Courses Hosted", value: "200+" },
-    ],
-  },
-];
+const projects: never[] = [];
 ---
 
 <MainLayout title="Projects" description="Explore my portfolio of web applications, libraries, and digital products — all built with modern technologies and best practices." currentPath="/projects">
@@ -193,66 +42,20 @@ const projects = [
 
   <section class="section" aria-labelledby="projects-grid-heading">
     <div class="container">
-      <div class="grid grid-3" role="list">
-        {projects.map((project, i) => (
-          <article class="card card-interactive group" role="listitem" data-animate style={`animation-delay: ${i * 0.08}s`}>
-            <div class="aspect-video rounded-lg mb-4 relative overflow-hidden project-thumb" style={`background: ${getProjectGradient(project.id)}`} data-project={project.id}>
-              <div class="absolute inset-0 opacity-5 project-noise" />
-
-              <div class="absolute top-3 right-3">
-                <span class="tag tag-accent text-xs">{project.category}</span>
-              </div>
-              <div class="absolute bottom-3 left-3 right-3 flex-gap-2">
-                <span class="tag bg-bg/80 backdrop-blur text-xs">{project.status}</span>
-              </div>
-
-              <div class="absolute inset-0 flex-center relative z-10" set:html={getProjectIcon(project.id)} />
-
-              <div class="absolute inset-0 bg-gradient-to-t from-bg/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-                <div class="w-full flex-gap-2 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
-                  <a href={project.link} class="btn btn-primary text-sm flex-1" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                  <a href={project.github} class="btn btn-secondary text-sm flex-1" target="_blank" rel="noopener noreferrer">Code</a>
-                </div>
-              </div>
-            </div>
-
-            <div class="flex-gap-2 flex-wrap mb-3">
-              {project.tags.slice(0, 4).map(tag => (
-                <span class="tag text-xs">{tag}</span>
-              ))}
-              {project.tags.length > 4 && (
-                <span class="tag text-xs text-subtle">+{project.tags.length - 4} more</span>
-              )}
-            </div>
-
-            <h3 class="heading-4 mb-2 group-hover:text-accent transition-colors">{project.title}</h3>
-            <p class="text-body text-muted mb-4 line-clamp-2">{project.description}</p>
-
-            <div class="flex-gap-4 mb-4">
-              <a href={project.link} class="link text-sm font-medium inline-flex flex-gap-2" target="_blank" rel="noopener noreferrer">
-                Live Demo
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
-                </svg>
-              </a>
-              <a href={project.github} class="link text-sm font-medium inline-flex flex-gap-2" target="_blank" rel="noopener noreferrer">
-                Code
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                </svg>
-              </a>
-            </div>
-
-            <div class="pt-4 border-t border-border grid grid-3 gap-4 text-center">
-              {project.metrics.map(metric => (
-                <div>
-                  <div class="text-lg font-bold gradient-text">{metric.value}</div>
-                  <div class="text-xs text-subtle">{metric.label}</div>
-                </div>
-              ))}
-            </div>
-          </article>
-        ))}
+      <div class="card text-center py-16" data-animate>
+        <div class="w-20 h-20 mx-auto mb-6 flex-center bg-accent-dim rounded-2xl">
+          <svg class="w-10 h-10 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M21 20V10a2 2 0 0 0-2-2H9V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2Z" />
+            <path d="M9 14h6" />
+            <path d="M9 18h6" />
+            <path d="M5 10h16" />
+          </svg>
+        </div>
+        <h2 class="heading-2 mb-3">No Projects Yet</h2>
+        <p class="text-body-lg text-muted mb-6 max-w-md mx-auto">
+          I'm currently building up my portfolio. Check back soon for new projects, or visit my <a href="/blog" class="link">blog</a> for technical writings in the meantime.
+        </p>
+        <a href="/contact" class="btn btn-primary text-lg px-8 py-3">Start a Conversation</a>
       </div>
     </div>
   </section>

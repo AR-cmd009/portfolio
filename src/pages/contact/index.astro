@@ -17,8 +17,8 @@ import MainLayout from "../../layouts/MainLayout.astro";
               {
                 icon: '<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>',
                 title: "Email",
-                value: "hello@example.com",
-                href: "mailto:hello@example.com",
+                value: "armustafa423@gmail.com",
+                href: "mailto:armustafa423@gmail.com",
               },
               {
                 icon: '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
@@ -54,7 +54,6 @@ import MainLayout from "../../layouts/MainLayout.astro";
             <ul class="space-y-3">
               {[
                 "Reply within 24 hours (usually much faster)",
-                "Free 30-minute discovery call",
                 "Honest assessment — I'll tell you if I'm not the right fit",
                 "Clear timeline and budget estimate after scoping",
               ].map((item, i) => (
@@ -70,7 +69,7 @@ import MainLayout from "../../layouts/MainLayout.astro";
         </div>
 
         <div data-animate style="animation-delay: 0.1s;">
-          <form class="card space-y-6" action="https://formspree.io/f/your-form-id" method="POST" id="contact-form">
+          <form class="card space-y-6" action="https://formspree.io/f/mkjrdjll" method="POST" id="contact-form">
             <input type="hidden" name="_next" value="/contact?success=true" />
 
             <div class="grid grid-2 gap-6">
@@ -115,23 +114,9 @@ import MainLayout from "../../layouts/MainLayout.astro";
             </div>
 
             <div>
-              <label for="budget" class="block text-sm font-medium mb-2">Budget Range</label>
-              <select id="budget" name="budget" class="input">
-                <option value="">Select a budget range</option>
-                <option value="5k-15k">$5,000 - $15,000</option>
-                <option value="15k-30k">$15,000 - $30,000</option>
-                <option value="30k-50k">$30,000 - $50,000</option>
-                <option value="50k-100k">$50,000 - $100,000</option>
-                <option value="100k+">$100,000+</option>
-                <option value="not-sure">Not sure yet</option>
-              </select>
-            </div>
-
-            <div>
               <label for="timeline" class="block text-sm font-medium mb-2">Timeline</label>
               <select id="timeline" name="timeline" class="input">
                 <option value="">Select a timeline</option>
-                <option value="asap">ASAP</option>
                 <option value="1-2-months">1-2 months</option>
                 <option value="3-6-months">3-6 months</option>
                 <option value="6-months+">6+ months</option>
