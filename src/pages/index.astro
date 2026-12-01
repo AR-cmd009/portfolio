@@ -1,30 +1,6 @@
 ---
 import MainLayout from "../layouts/MainLayout.astro";
 
-const featuredProjects = [
-  {
-    title: "E-Commerce Platform",
-    description: "Full-stack e-commerce solution with real-time inventory, Stripe payments, and admin dashboard.",
-    tags: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind"],
-    link: "/projects/ecommerce",
-    image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&q=80&w=800",
-  },
-  {
-    title: "Task Management App",
-    description: "Collaborative task manager with real-time updates, drag-and-drop boards, and team workspaces.",
-    tags: ["React", "Node.js", "Socket.io", "MongoDB"],
-    link: "/projects/taskmanager",
-    image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=800",
-  },
-  {
-    title: "Design System",
-    description: "Accessible component library with Storybook, design tokens, and multi-framework support.",
-    tags: ["React", "TypeScript", "Storybook", "CSS Variables"],
-    link: "/projects/design-system",
-    image: "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&q=80&w=800",
-  },
-];
-
 const skills = [
   { category: "Frontend", items: ["React", "Next.js", "Astro", "TypeScript", "Tailwind CSS", "Framer Motion"] },
   { category: "Backend", items: ["Node.js", "Express", "PostgreSQL", "MongoDB", "Redis", "GraphQL"] },
@@ -50,9 +26,7 @@ const skills = [
     </div>
 
     <div class="container relative">
-      <div class="grid lg:grid-2 gap-12 items-center">
-        <!-- Left: Content -->
-        <div class="max-w-3xl" data-animate>
+      <div class="max-w-3xl mx-auto" data-animate>
           <div class="flex-gap-2 flex-wrap mb-6" data-animate style="animation-delay: 0.1s;">
             <span class="tag tag-accent">Available for freelance</span>
             <span class="tag">Open to collaborations</span>
@@ -100,109 +74,10 @@ const skills = [
           </div>
         </div>
 
-        <!-- Right: Terminal/Code Visual -->
-        <div class="hidden lg:block relative" data-animate style="animation-delay: 0.3s;">
-          <div class="card glass relative overflow-hidden" style="max-width: 520px; margin: 0 auto;">
-            <!-- Terminal header -->
-            <div class="flex-gap-2 px-4 py-3 bg-bg-elevated/50 border-b border-border">
-              <div class="flex-gap-1.5">
-                <div class="w-3 h-3 rounded-full bg-warm" />
-                <div class="w-3 h-3 rounded-full bg-yellow-500" />
-                <div class="w-3 h-3 rounded-full bg-green-500" />
               </div>
-              <div class="flex-1 text-center text-xs text-subtle font-mono">terminal — zsh</div>
-              <div class="w-3 h-3 rounded-full bg-border" />
-            </div>
-
-            <!-- Terminal content -->
-            <div class="p-6 font-mono text-sm leading-relaxed overflow-x-auto" style="font-family: var(--font-mono);">
-              <div class="flex-gap-2 text-muted mb-4">
-                <span>~/portfolio</span>
-                <span class="text-accent">$</span>
-                <span class="text-fg"> npm run dev</span>
-              </div>
-
-              <div class="space-y-2 text-fg" id="terminal-output">
-                <div class="text-muted">▶ Astro v7.4.13 ready in 1593ms</div>
-                <div class="flex-gap-2">
-                  <span class="text-cool">┃ Local   </span>
-                  <span class="text-fg">http://localhost:4321/</span>
-                </div>
-                <div class="flex-gap-2">
-                  <span class="text-cool">┃ Network </span>
-                  <span class="text-fg">use --host to expose</span>
-                </div>
-                <div class="text-muted mt-2">▶ watching for file changes...</div>
-
-                <div class="flex-gap-2 text-muted mt-4">
-                  <span>~/portfolio</span>
-                  <span class="text-accent">$</span>
-                  <span class="text-fg"> npm run build</span>
-                </div>
-
-                <div class="space-y-1 text-muted">
-                  <div>▶ Building static entrypoints...</div>
-                  <div class="ml-4">✓ /index.html</div>
-                  <div class="ml-4">✓ /about/index.html</div>
-                  <div class="ml-4">✓ /projects/index.html</div>
-                  <div class="ml-4">✓ /blog/index.html</div>
-                  <div class="ml-4">✓ /contact/index.html</div>
-                  <div class="ml-4">✓ /rss.xml</div>
-                  <div class="ml-4">✓ /sitemap-index.xml</div>
-                </div>
-
-                <div class="text-accent mt-2">✓ 7 pages built in 2.1s</div>
-                <div class="text-success mt-1">Build complete! Ready for deployment.</div>
-
-                <div class="flex-gap-2 text-muted mt-4">
-                  <span>~/portfolio</span>
-                  <span class="text-accent">$</span>
-                  <span class="text-fg"> vercel --prod</span>
-                </div>
-
-                <div class="text-muted mt-2">▶ Deploying to Vercel...</div>
-                <div class="text-muted">▶ Build completed</div>
-                <div class="text-muted">▶ Functions bundled</div>
-                <div class="text-accent">▶ https://portfolio-ar-cmd009.vercel.app</div>
-                <div class="text-success mt-1">🚀 Live in 12s!</div>
-              </div>
-
-              <!-- Blinking cursor -->
-              <div class="flex-gap-2 mt-4">
-                <span class="text-muted">~/portfolio</span>
-                <span class="text-accent">$</span>
-                <span class="text-fg animate-blink">_</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Floating particles -->
-          <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
-            <div class="absolute top-1/4 left-1/4 w-2 h-2 bg-accent/30 rounded-full animate-float" style="animation-delay: 0s;"></div>
-            <div class="absolute top-3/4 right-1/3 w-1 h-1 bg-cool/30 rounded-full animate-float" style="animation-delay: 2s;"></div>
-            <div class="absolute bottom-1/4 left-1/3 w-1.5 h-1.5 bg-warm/30 rounded-full animate-float" style="animation-delay: 4s;"></div>
-            <div class="absolute top-1/2 right-1/4 w-1 h-1 bg-accent/20 rounded-full animate-float" style="animation-delay: 1s;"></div>
-          </div>
-        </div>
-      </div>
     </div>
 
-    <style is:global>
-      @keyframes float {
-        0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.3; }
-        25% { transform: translate(20px, -20px) scale(1.2); opacity: 0.5; }
-        50% { transform: translate(-15px, 15px) scale(0.8); opacity: 0.2; }
-        75% { transform: translate(10px, -10px) scale(1.1); opacity: 0.4; }
-      }
-      .animate-blink {
-        animation: blink 1s step-end infinite;
-      }
-      @keyframes blink {
-        0%, 50% { opacity: 1; }
-        51%, 100% { opacity: 0; }
-      }
-    </style>
-  </section>
+      </section>
 
   <!-- Skills Section -->
   <section class="section" aria-labelledby="skills-heading">
