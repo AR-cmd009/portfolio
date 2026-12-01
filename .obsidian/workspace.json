@@ -27,8 +27,7 @@
               "title": "Graph view"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -195,18 +194,18 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "c5b715b87963e68c",
+  "active": "69c713edccecccdc",
   "lastOpenFiles": [
     "dist/sitemap-0.xml",
     "dist/index.html",
     "dist/sitemap-index.xml",
     "dist/rss.xml",
-    "dist/projects/design-system/index.html",
     "dist/projects/task-management-app/index.html",
     "dist/projects/ecommerce-platform/index.html",
+    "dist/projects/design-system/index.html",
     "dist/projects/analytics-dashboard/index.html",
     "dist/projects/task-management-app",
-    "dist/projects/design-system",
+    "dist/projects/index.html",
     "dist/projects/ecommerce-platform",
     "dist/favicon.svg",
     "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/tslib/SECURITY.md",
