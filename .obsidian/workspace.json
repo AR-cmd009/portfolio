@@ -4,27 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "db16c3cd74f3cb3a",
+        "id": "f05f47cea0411d91",
         "type": "tabs",
         "children": [
           {
-            "id": "69c713edccecccdc",
+            "id": "56c00b6b36e0f9db",
             "type": "leaf",
             "state": {
               "type": "nebula",
               "state": {},
               "icon": "orbit",
               "title": "Nebula"
-            }
-          },
-          {
-            "id": "c5b715b87963e68c",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
             }
           }
         ]
@@ -194,13 +184,12 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "69c713edccecccdc",
+  "active": "56c00b6b36e0f9db",
   "lastOpenFiles": [
-    "src/pages/index.astro.tmp.1296.cdb1f4ac91c7",
-    "src/pages/projects/index.astro.tmp.1296.79c3e5965aa7",
-    "src/pages/projects/index.astro.tmp.1296.c6b16c0a924b",
-    "src/layouts/Layout.astro.tmp.1296.787d2720db47",
-    "copilot/skills/obsidian-markdown/SKILL.md",
+    "node_modules/jsonc-parser/LICENSE.md",
+    "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
+    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
+    "examples/toml.js.md",
     "dist/sitemap-0.xml",
     "dist/index.html",
     "dist/sitemap-index.xml",
@@ -208,7 +197,12 @@
     "dist/projects/task-management-app/index.html",
     "dist/projects/ecommerce-platform/index.html",
     "dist/projects/design-system/index.html",
+    "dist/projects/analytics-dashboard/index.html",
+    "dist/projects/task-management-app",
+    "dist/projects/index.html",
     "dist/favicon.svg",
+    "node_modules/@tybys/wasm-util/README.md",
+    "node_modules/@tailwindcss/node/README.md",
     "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/tslib/SECURITY.md",
     "node_modules/@tailwindcss/oxide-wasm32-wasi/README.md",
     "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/tslib/README.md",
@@ -216,6 +210,9 @@
     "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/wasi-threads/README.md",
     "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/runtime/README.md",
     "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/core/README.md",
+    "node_modules/undici/docs/docs/best-practices/mocking-request.md",
+    "node_modules/ms/license.md",
+    "copilot/skills/obsidian-markdown/SKILL.md",
     "node_modules/caniuse-lite/README.md",
     "node_modules/update-browserslist-db/README.md",
     "node_modules/node-releases/README.md",
@@ -225,13 +222,6 @@
     "node_modules/lilconfig/readme.md",
     "node_modules/tailwindcss/node_modules/readdirp/README.md",
     "node_modules/dlv/README.md",
-    "node_modules/didyoumean/README.md",
-    "node_modules/tailwindcss/node_modules/chokidar/node_modules/glob-parent/CHANGELOG.md",
-    "node_modules/merge2/README.md",
-    "node_modules/tailwindcss/lib/postcss-plugins/nesting/README.md",
-    "node_modules/tailwindcss/lib/value-parser/README.md",
-    "node_modules/@jridgewell/remapping/README.md",
-    "node_modules/postcss-load-config/README.md",
-    "node_modules/is-glob/README.md"
+    "node_modules/didyoumean/README.md"
   ]
 }

@@ -52,7 +52,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": null,
-  "lastShownStartupVersion": null,
+  "lastShownStartupVersion": "4.1.1",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -148,7 +148,7 @@
       "info": {
         "id": "default",
         "displayName": "Default (recommended)",
-        "description": "Use the default model (currently Opus 5.5) · $4/$20 per Mtok"
+        "description": "Use the default model (currently qwen3.8:27b[1m])"
       },
       "configuredModelId": "e9d7dac5-924b-4434-9a40-3e5060fbfe36",
       "configuredAt": 1796087745453
@@ -157,8 +157,8 @@
       "providerId": "5061f7c1-7fda-4bd3-95d0-5d537bf77d8f",
       "info": {
         "id": "opus",
-        "displayName": "Opus",
-        "description": "Opus 5.5 · Best for everyday, complex tasks · $4/$20 per Mtok"
+        "displayName": "qwen3.8:27b",
+        "description": "Custom Opus model"
       },
       "configuredModelId": "c8ea37fa-1c2b-44ed-b9f8-df894a3000e9",
       "configuredAt": 1796087745454
@@ -177,8 +177,8 @@
       "providerId": "5061f7c1-7fda-4bd3-95d0-5d537bf77d8f",
       "info": {
         "id": "sonnet",
-        "displayName": "Sonnet",
-        "description": "Sonnet 5.5 · Efficient for routine tasks · $2/$10 per Mtok"
+        "displayName": "qwen3.8:27b",
+        "description": "Custom Sonnet model"
       },
       "configuredModelId": "10b90ba6-08f6-42a3-8801-679a8d4cc6cc",
       "configuredAt": 1796087745454
@@ -187,8 +187,8 @@
       "providerId": "5061f7c1-7fda-4bd3-95d0-5d537bf77d8f",
       "info": {
         "id": "haiku",
-        "displayName": "Haiku",
-        "description": "Haiku 5.5 · Fastest for quick answers · $0.10/$0.50 per Mtok ($0.50/$2.50 for prompts over 100k)"
+        "displayName": "qwen3.8:27b",
+        "description": "Custom Haiku model"
       },
       "configuredModelId": "cef3810f-8b62-4997-ad60-aa5655bf6d6c",
       "configuredAt": 1796087745454
@@ -347,11 +347,8 @@
     ],
     "defaultEnabledIds": [
       "copilot-plus-flash",
-      "glm-5.2",
       "glm-5.3-flash",
-      "deepseek-v4-pro",
-      "deepseek-v4.1-flash",
-      "minimax-m3"
+      "deepseek-v4.1-flash"
     ]
   },
   "connectors": [],

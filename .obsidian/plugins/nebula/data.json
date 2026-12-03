@@ -1,13 +1,13 @@
 {
   "settings": {
-    "color": "#9fdcff",
-    "glow": 0.8,
-    "glowSize": 1,
+    "color": "#b38cff",
+    "glow": 0.25,
+    "glowSize": 0.4,
     "nodeSize": 3,
     "links": 3,
     "rings": 3,
     "beads": 800,
-    "beadSpeed": 2.1,
+    "beadSpeed": 0.9,
     "comets": true,
     "spin": 1,
     "pulse": true,
